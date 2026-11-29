@@ -12,3 +12,9 @@
 - [ ] Desarrollar proyectos que demuestren mis habilidades.
 - [ ] Construir un perfil profesional competitivo en el mundo de la tecnología.
 
+
+## 🌱 Mi meta personal
+
+- [ ] Mejorar mi disciplina y organización diaria.
+- [ ] Desarrollar hábitos de aprendizaje constante.
+- [ ] Fortalecer mi confianza y mis habilidades de comunicación.
